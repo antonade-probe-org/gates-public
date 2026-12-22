@@ -5,3 +5,5 @@ updates:
     target-branch: dis2
     schedule:
       interval: daily
+    cooldown:
+      default-days: 0
