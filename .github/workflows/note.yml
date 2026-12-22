@@ -1,0 +1,8 @@
+name: note
+on: workflow_dispatch
+permissions: {}
+jobs:
+  note:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: antonade-probe-org/gates-queue@v1.0.0
